@@ -10,3 +10,4 @@
 * We had our discussion for the project and whom should we consult for the project. We decided to visit a course educational center, to ask them what features would they want to include in this project. 
 * We discussed the roles each member of the group should have.
 * We had another discussion for which framework should we use
+* We consulted with the professor whether we should use Java Servlet to create a webapp or not.
