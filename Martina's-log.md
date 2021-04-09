@@ -4,7 +4,7 @@
 * We listed pros and cons for the two topics and decided to try the TestMe system (also we asked the professor's opinion)
 * After voting, we decided that Imran would be the team leader for our group.
 
-# ** Week 2**
+# **Week 2**
 * Each of us created our github accounts. We added a description for the project.
 * The decision for the name was made: TestMe.
 * We had our discussion for the project and whom should we consult for the project. We decided to visit a course educational center, to ask them what features would they want to include in this project. 
