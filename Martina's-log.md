@@ -11,3 +11,12 @@
 * We discussed the roles each member of the group should have.
 * We had another discussion for which framework should we use
 * We consulted with the professor whether we should use Java Servlet to create a webapp or not.
+
+# **Week 3**
+* Joana suggested we had a live meeting and so we did in Durres.
+* Each of us had prepared a short presentation of the idea of implementation we had.
+* We did a division of work based on our skills.
+* We assigned as a task to watch tutorials if needed.
+* I decided to work on the webpage part with two others members of my group.
+* We are working on the sketches of the webpage and how we want it to look.
+* Currently, I am writing the meeting reports.
