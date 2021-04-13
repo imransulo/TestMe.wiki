@@ -14,4 +14,4 @@
 
 5. The test will have 3 sections from when we can log in:Admin,Professor,Student.
 
-6. We decided to work with java so to convert it in a web app,we will use Java Servlet.
+6. We considered to work with java so to convert it in a web app,we thought of using Java Servlet.
