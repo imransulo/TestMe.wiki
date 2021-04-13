@@ -15,3 +15,16 @@
 5. The test will have 3 sections from when we can log in:Admin,Professor,Student.
 
 6. We considered to work with java so to convert it in a web app,we thought of using Java Servlet.
+
+### Week 3
+1.We did a live meeting in Durres.
+
+2.We had some presentations on our ideas of what we should do.
+
+3.We concluded that we wil make the TestMe program with Java and the ones to write the code will be Me,Imran and Raziena.The other 3 students will make a webpage about our program usin php,html,css,javascript.
+
+4.We made these choices based on our skills but we will also help on each others job.
+
+5.We talked with a course center to discuss our problems and difficulties we had and what can we add more to our idea to make it as accomplished as possible as a program.
+
+6.We thought the TestMe to be simple and effective just with true and false alternatives.
