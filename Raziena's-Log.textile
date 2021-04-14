@@ -6,12 +6,13 @@
 -We chose our group leader.
 
 *Week 2*
-Our leader created the github account and invited us.
-After consulting with the professor we decided that we would work on the quiz app.
-We named it "TestMe".
-Also, we discussed more about the app features and focused on adding some other elements in order to make it practical.
+-Our leader created the github account and invited us.
+-After consulting with the professor we decided that we would work on the quiz app.
+-We named it "TestMe".It seems to be short and easy to remember :).
+-We claimed our responsibilities and got familiar with group work.
+-Also, we discussed more about the app features and focused on adding some other elements in order to make it practical.
 
 *Week 3*
-We all met in Durres to visit a course center to talk more about our idea and what features should we include.
-We talked with each other in what we are good at and divided the work.
-We decided that we will also create a web page about our program
+-We all met in Durres to visit a course center to talk more about our idea and what features should we include.
+-We talked with each other in what we are good at and divided the work.
+-We decided that we will also create a web page about our program
