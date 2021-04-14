@@ -1,0 +1,16 @@
+
+*Week 1*
+We had a lot of ideas at first.
+Then we were unsure on what to choose between the attendance system and the quiz system.
+We were sure of one thing though: working on java.
+We chose our group leader.
+
+*Week 2*
+Our leader created the github account and invited us.
+After consulting with the professor we decided that we would work on the quiz app.
+We named it "TestMe".
+
+*Week 3*
+We all met in Durres to visit a course center to talk more about our idea and what features should we include.
+We talked with each other in what we are good at and divided the work.
+We decided that we will also create a web page about our program
