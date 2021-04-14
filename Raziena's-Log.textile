@@ -1,4 +1,6 @@
 
+***
+
 *Week 1*
 -We had a lot of ideas at first, and thinking in a detailed way was our primary goal.
 -Then we were unsure on what to choose between the attendance system and the quiz system.
