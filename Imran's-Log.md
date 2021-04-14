@@ -1,6 +1,6 @@
 **Week 1:**
 
-We discussed about the project idea until we came up with the final idea which was the quiz app.
+We discussed about the project idea until we came up with 2 final ideas which were the quiz system and the attendance system.
 
 We decided that we will work with java.
 
@@ -12,7 +12,7 @@ We decided who will become the team leader.
 
 **Week 2**
 
-We decided that the name of the project should be "TestMe"
+After talking with the professor, we decided that we should work on the quiz app and called it "TestMe"
 
 I created the github account and invited all the other members.
 
