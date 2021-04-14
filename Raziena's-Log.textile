@@ -14,5 +14,5 @@
 
 *Week 3*
 -We all met in Durres to visit a course center to talk more about our idea and what features should we include.
--We talked with each other in what we are good at and divided the work.
+-We talked with each other in what we are good at and divided the work. 
 -We decided that we will also create a web page about our program
