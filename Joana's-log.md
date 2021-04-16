@@ -2,7 +2,6 @@
 * We brainstormed ideas about different topics.
 * We decided the topic of our project considering the pros and cons of those ideas.
 * We chose our team leader and decided how we would work as a group.
-<p>
 
 
 # Week 2
@@ -11,3 +10,10 @@
 * So as to have a better idea of what would be useful to add in our project, we visited a course educational center.
 * We had discussions about the role of each member and about the project frameworks.
 * We also discussed with the professor about the languages we could use for this project.
+
+
+# Week 3
+* We had our first live meeting.
+* After having a better overall idea from the past two weeks, we discussed about some more specific details of the project.
+* We eventually decided to use java for our “TestMe” program, and html, php, css, and JavaScript for the webpage.
+* We got separated into two subgroups; one to work on the program, and one on the webpage (me being part of the later).
