@@ -2,6 +2,7 @@
 * We brainstormed ideas about different topics.
 * We decided the topic of our project considering the pros and cons of those ideas.
 * We chose our team leader and decided how we would work as a group.
+<br/>
 
 
 # Week 2
@@ -10,6 +11,7 @@
 * So as to have a better idea of what would be useful to add in our project, we visited a course educational center.
 * We had discussions about the role of each member and about the project frameworks.
 * We also discussed with the professor about the languages we could use for this project.
+<br/>
 
 
 # Week 3
