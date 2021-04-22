@@ -28,3 +28,15 @@
 5.We talked with a course center to discuss our problems and difficulties we had and what can we add more to our idea to make it as accomplished as possible as a program.
 
 6.We thought the TestMe to be simple and effective just with true and false alternatives.
+
+#### Week 4
+1.Opinion on the logo of the program and the website.
+
+2.The making of UML with my group:Me,Imran and Raziena on a file shared together.
+
+3.Giving a opinion on the sketches of the website.
+
+4.I worked on the requirments with other members of the group on a file shared all together.
+
+5.The UML may be modified in the upcoming week.
+
