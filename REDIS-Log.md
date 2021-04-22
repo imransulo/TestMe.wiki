@@ -12,3 +12,8 @@ I created github account and joined my team. Two of our group members visited a 
 
 We met and discused face to face for the first time. We all visited the course center one more time to talk more about the project.
 We heard each others ideas and what we are good at and divided the work. I will make a web page with other members of team to present our project online for clients. Others will work more with code in java.
+
+### Week 4:
+During this week we had several meetings.
+I was not attending all of the meetings, but I have been in contact with group members for every progress we have done with our project. We worked on the requirements specification document and web team (including me) opened another meet for sketches of the webpage. We decided which features to include in website of TestMe. We decided to include a log in for admins and a sign up box for members, a calendar for specific dates of exams and all available certificates that TestMe offers will be online for visitors to have more informations.
+We just started testing some codes regarding the web. We decided the final logo of the program and webpage.
