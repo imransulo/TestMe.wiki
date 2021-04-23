@@ -1,3 +1,18 @@
+**Week 4:**
+
+We organized online meetings and worked on the requirements specification document.
+
+I focused more on some advanced materials about java programming in order to be prepared for the implementation part.
+
+I reorganized some features of the program, which we specified in the functional requirements.
+
+After discussing the proper requirements, me, Raziena and Kleit presented a UML diagram in order to better understand, maintain and document information about our program.
+
+I carefully followed the work of the students who worked on the web page.
+
+
+
+***
 **Week 3:**
 
 We met live for the first time.
