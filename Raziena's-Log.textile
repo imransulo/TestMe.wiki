@@ -1,5 +1,12 @@
+*Week 4*
+-This week we organized 5 meetings. I attended all the meetings. 
+-Together with other members of the group, we worked on the requirements specification document.
+-I followed some specific tutorials in java programming, since we will start coding soon.
+-Me, Imran and Kleit discussed together and built the UML diagram in order to offer a clear and expressive presentation of requirements, functions and processes of our program. We will continue working and improving during the upcoming weeks.
+-I shared my own ideas on some web page features. 
 
 ***
+
 *Week 3*
 -We all met in Durres to visit a course center to talk more about our idea and what features should we include.
 -We talked with each other in what we are good at and divided the work. So, me, Imran and Kleit will focus on coding with java. 
