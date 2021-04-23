@@ -1,10 +1,14 @@
-**Week 1:**
+**Week 3:**
 
-We discussed about the project idea until we came up with 2 final ideas which were the quiz system and the attendance system.
+We met live for the first time.
 
-We decided that we will work with java.
+We all visited the course center one more time to talk more about the project.
 
-We decided who will become the team leader.
+We heard each others ideas and what we are good at and divided the work.
+
+We decided that we will also make a web page showcasing our project.
+
+Me and 2 other members are going to work on the java project while the rest will work on the web page.
 
 
 
@@ -21,14 +25,11 @@ Two of our members visited a course center and talked about the features we are 
 
 ***
 
-**Week 3**
+**Week 1**
 
-We met live for the first time.
 
-We all visited the course center one more time to talk more about the project.
+We discussed about the project idea until we came up with 2 final ideas which were the quiz system and the attendance system.
 
-We heard each others ideas and what we are good at and divided the work.
+We decided that we will work with java.
 
-We decided that we will also make a web page showcasing our project.
-
-Me and 2 other members are going to work on the java project while the rest will work on the web page.
+We decided who will become the team leader.
