@@ -19,3 +19,13 @@
 * After having a better overall idea from the past two weeks, we discussed about some more specific details of the project.
 * We eventually decided to use java for our “TestMe” program, and html, php, css, and JavaScript for the webpage.
 * We got separated into two subgroups; one to work on the program, and one on the webpage (me being part of the later).
+<br/>
+
+
+# Week 4
+* We've been having some GoogleMeet meetings this past week.
+* I couldn't attend all of them, but I was active when working on the document with requirements specification.
+* Our subgroup of the webpage has been also having other meetings to decide on the design of the webpage.
+* Each of us did some brainstorming on it's own before meeting and then we made decisions regarding which of those ideas to implement.
+* We also decided what logo we'll be using for this project.
+* We've just started coding now.
