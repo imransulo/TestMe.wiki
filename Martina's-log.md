@@ -1,3 +1,8 @@
+# **Week 6**
+* I was present at our meeting.
+* I contributed and did my part in the second draft of requirements specification document. While on Google Meet I shared the document through google drive so all members present could contribute.
+* I worked on the use case diagrams.
+
 # **Week 4**
 * We had several meetings this week: 5 of them.
 * I was attended all of the meetings. We worked on the requirements specification document.
