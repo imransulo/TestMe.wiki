@@ -1,4 +1,5 @@
 **Week 6:**
+
 We organized our meeting.
 
 I worked on use case diagrams. 
