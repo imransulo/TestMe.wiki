@@ -5,9 +5,6 @@ I worked on use case diagrams.
 
 During this week I have been practicing on some javafx tutorials.
 
-I 
-
-
 **
 
 **Week 4:**
