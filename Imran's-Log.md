@@ -1,3 +1,15 @@
+**Week 6:**
+We organized our meeting.
+
+I worked on use case diagrams. 
+
+During this week I have been practicing on some javafx tutorials.
+
+I 
+
+
+**
+
 **Week 4:**
 
 We organized online meetings and worked on the requirements specification document.
