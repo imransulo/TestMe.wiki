@@ -2,7 +2,7 @@
 -I attended the meeting. 
 -I focused on building use case diagrams.
 -I followed and gave my suggestions on the Requirements Specification document.
--Imran shared some javafx tutorials, so I have been following some of the them, too.
+-Imran shared some javafx tutorials, so I have been practicing, too.
 
 ***
 
