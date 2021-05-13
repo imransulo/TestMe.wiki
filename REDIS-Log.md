@@ -1,3 +1,7 @@
+### Week 5:
+I attended all the meeting and discussed about some features to add or remove from basic idea of website.
+During this week I was focused more on the build of website and started with structure, testing some codes and preview of web interface.
+
 ### Week 1:
 
 We discussed about the project idea until we came up with two final ideas which were the quiz system and the attendance system.
