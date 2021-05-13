@@ -1,3 +1,15 @@
+# Week 7
+1. I attended all the 3 online meetings this week.
+
+2. We worked on the database of the program, requirements(usability, constraints, assumptions, dependencies, and use/case scenarios).
+
+3. Me and Martina worked one day on the requirements live.
+
+4. All the group members including me discussed some new ideas about the program and webpage to make it more completed as a project.
+
+5. After completing some points of the requirements, Imran, Raziena, and I worked on the connection of the database with the java program
+
+
 # Week 6
 1. I was present at the meeting held on Thursday.
 
