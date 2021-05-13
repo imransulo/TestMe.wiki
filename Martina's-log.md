@@ -1,13 +1,19 @@
+# **Week 7**
+* I was present at all our meetings.
+* I worked on the documentation of requirements: specifically in the use scenarios, use cases, assumptions, dependencies, constraints with my other teammates.
+* I wrote the meeting report.
+* I worked with my web group about some sketches and did some thinking of new features we want to add. We created some layout to have a better idea for the implementation of the code.
+
 # **Week 6**
 * I was present at our meeting.
-* I contributed and did my part in the second draft of requirements specification document. While on Google Meet I shared the document through google drive so all members present could contribute.
+* I contributed and did my part in the second draft of the requirements specification document. While on Google Meet I shared the document through google drive so all members present could contribute.
 * I worked on the use case diagrams.
 
 # **Week 4**
 * We had several meetings this week: 5 of them.
 * I was attended all of the meetings. We worked on the requirements specification document.
-* The group of web (including me) opened a meet and discussed and designed the sketches of the webpage.
-* We decided which features to include and which not. We decided to include a log in/ sign up box, a calendar for the exams and
+* The group of the web (including me) opened a meet and discussed and designed the sketches of the webpage.
+* We decided which features to include and which not. We decided to include a login/ sign up box, a calendar for the exams and
 pictures of all the certificates that the TestMe offers.
 * We just started implementing some code regarding the web.
 * We decided the logo of the program and webpage.
