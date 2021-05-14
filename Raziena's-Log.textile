@@ -1,3 +1,14 @@
+*Week 7*
+-We organized several meetings this week. I attended all the meetings.
+-Imran and I worked on non functional requirements. 
+-We (subgroup of java application) decided to use java WindowBuilder, so each of us made the installation.
+-Since the three of us will be working in parallel, we made the connection of MySQL database in Java using eclipse.
+-During meeting discussions, I followed and made my suggestions about the website. 
+
+
+
+***
+
 *Week 6*
 -I attended the meeting. 
 -I focused on building use case diagrams.
@@ -10,7 +21,7 @@
 -This week we organized 5 meetings. I attended all the meetings. 
 -Together with other members of the group, we worked on the requirements specification document.
 -I followed some specific tutorials in java programming, since we will start coding soon.
--Me, Imran and Kleit discussed together and built the UML diagram in order to offer a clear and expressive presentation of requirements, functions and processes of our program. We will continue working and improving during the upcoming weeks.
+-Imran, Klit and I discussed together and built the UML diagram in order to offer a clear and expressive presentation of requirements, functions and processes of our program. We will continue working and improving during the upcoming weeks.
 -I shared my own ideas on some features of the web page. 
 
 ***
