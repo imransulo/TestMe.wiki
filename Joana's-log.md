@@ -29,3 +29,10 @@
 * Each of us did some brainstorming on it's own before meeting and then we made decisions regarding which of those ideas to implement.
 * We also decided what logo we'll be using for this project.
 * We've just started coding now.
+<br/>
+
+
+# Week 6
+* We had 3 GoogleMeet meetings this week.
+* I helped with the fulfillment of the requirements.
+* All of us in the web subgroup did some layout drafts that we're curretly testing.
