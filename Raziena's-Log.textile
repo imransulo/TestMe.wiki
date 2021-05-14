@@ -4,6 +4,7 @@
 -We (subgroup of java application) decided to use java WindowBuilder, so each of us made the installation.
 -Since the three of us will be working in parallel, we made the connection of MySQL database in Java using eclipse.
 -During meeting discussions, I followed and made my suggestions about the website. 
+-Following professor recommendations, we revised our use case diagrams. 
 
 
 
