@@ -2,7 +2,8 @@
 -We organized several meetings this week. I attended all the meetings.
 -Imran and I worked on non functional requirements. 
 -We (subgroup of java application) decided to use java WindowBuilder, so each of us made the installation.
--Since the three of us will be working in parallel, we made the connection of MySQL database in Java using eclipse.
+-Since the three of us will be working in parallel, we made the connection of MySQL with eclipse.
+-We started to work with the code. We made the design of the log in/sign up page of the student and teacher.
 -During meeting discussions, I followed and made my suggestions about the website. 
 -Following professor recommendations, we revised our use case diagrams. 
 
