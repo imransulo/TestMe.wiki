@@ -4,13 +4,13 @@ We organized several meetings this week.
 
 Raziena and I worked on non functional requirements.
 
-I studied some java tutorials, and then installed Java WindowBuilder. 
+We studied some java tutorials, and then installed Java WindowBuilder. 
 
-I also studied how to connect and use my sql with eclipse. 
+We also studied how to connect and use my sql with eclipse. 
 
-After connected them together i started to work on the code.
+After connected them together we started to work on the code.
 
-I designed a decent log in page for the teacher and student using Java Windowsbuilder.
+We designed a decent log in page for the teacher and student using Java Windowsbuilder.
 
 By following professor feedback, I contributed in admin and student use case diagrams. 
 
