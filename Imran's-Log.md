@@ -8,7 +8,7 @@ We studied some java tutorials, and then installed Java WindowBuilder.
 
 We also studied how to connect and use my sql with eclipse. 
 
-After connected them together we started to work on the code.
+After connecting them together we started working on the code.
 
 We designed a decent log in page for the teacher and student using Java Windowsbuilder.
 
