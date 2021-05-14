@@ -1,3 +1,15 @@
+**Week 7:**
+We organized several meetings this week.
+Raziena and I worked on non functional requirements.
+I studied some java tutorials, and then decided to install java WindowBuilder. 
+I focused more in connecting MySQL database in java using eclipse.
+By following professor feedback, I contributed in admin and student use case diagrams. 
+
+
+
+
+***
+
 **Week 6:**
 
 We organized our meeting.
