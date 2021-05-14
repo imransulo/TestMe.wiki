@@ -1,4 +1,5 @@
 **Week 7:**
+
 We organized several meetings this week.
 Raziena and I worked on non functional requirements.
 I studied some java tutorials, and then decided to install java WindowBuilder. 
