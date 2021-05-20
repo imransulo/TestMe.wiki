@@ -1,3 +1,12 @@
+# **Week 8**
+* I was present at all our meetings.
+* I worked on the documentation of requirements: specifically in the manageability, system interfaces, security, data management, standards compliance, portability with Kleit.
+* I wrote the meeting report.
+* I worked on the activity diagrams: Admin, Teacher, Student, Student's signup, and exam evaluation.
+* I opened a folder for the diagrams we are going to work on next week too.
+* We are currently working on Data Flow Diagram too, but it is not yet ready.
+* We discussed some other functional requirements we want to add.
+
 # **Week 7**
 * I was present at all our meetings.
 * I worked on the documentation of requirements: specifically in the use scenarios, use cases, assumptions, dependencies, constraints with my other teammates.
@@ -21,8 +30,8 @@ pictures of all the certificates that the TestMe offers.
 # **Week 3**
 * Joana suggested we had a live meeting and so we did in Durres.
 * Each of us had prepared a short presentation of the idea of implementation we had.
-* We went at the course center and we discussed and consulted about our project.
-* We decided to do a program for the TestMe part and a webpage presenting the TestMe program. We will use Java for the program and php, html, css, javascript etc.
+* We went to the course center and we discussed and consulted about our project.
+* We decided to do a program for the TestMe part and a webpage presenting the TestMe program. We will use Java for the program and PHP, HTML, CSS, javascript, etc.
 * We did a division of work based on our skills.
 * We assigned as a task to watch tutorials if needed.
 * I decided to work on the webpage part with two others members of my group.
@@ -30,12 +39,12 @@ pictures of all the certificates that the TestMe offers.
 * Currently, I am writing the meeting reports.
 
 # **Week 2**
-* Each of us created our github accounts. We added a description for the project.
+* Each of us created our GitHub accounts. We added a description for the project.
 * The decision for the name was made: TestMe.
 * We had our discussion for the project and whom should we consult for the project. We decided to visit a course center, to ask them what features would they want to include in the project. 
 * We discussed the roles each member of the group should have.
-* We had another discussion for which framework should we use.
-* We consulted with the professor whether we should use Java Servlet to create a webapp or not.
+* We had another discussion about which framework should we use.
+* We consulted with the professor about whether we should use Java Servlet to create a web app or not.
 
 # **Week 1**
 * We discussed different ideas for the projects and came down to two final ideas.
