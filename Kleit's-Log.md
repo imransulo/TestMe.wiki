@@ -1,3 +1,13 @@
+# Week 8
+1.Martina and I had 1 online meeting and we worked together at the school' library.
+
+2.We worked on the documentation of the project, on manageability, security, data management, portability, etc.
+
+3.I did the ERD and the Relational Schema.
+
+4.We are currently working on Data Flow Diagrams.
+
+
 # Week 7
 1. I attended all the 3 online meetings this week.
 
