@@ -1,5 +1,16 @@
+# Week 9
+1. Martina and I had 1 meeting and we worked together on certificates.
+
+2. We worked on the requirements to add some more functional ones, worked on points we hadn't finished, etc.
+
+3. We fixed the ERD and the Relational Schema.
+
+4. We fixed activity diagrams.
+
+5. We gave a little contribution to the webpage and program code when we had a meeting all as a group.
+
 # Week 8
-1.Martina and I had 1 online meeting and we worked together at the school' library.
+1.Martina and I had 1 online meeting and we worked together at the school's library.
 
 2.We worked on the documentation of the project, on manageability, security, data management, portability, etc.
 
