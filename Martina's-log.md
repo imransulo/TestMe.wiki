@@ -1,3 +1,10 @@
+# **Week 9**
+* I was present at all our meetings, at one of them I worked with Kleit live.
+* I worked on the documentation of requirements: I read again the work until the functional requirements, to critically correct or add things needed. I added some functional requirements too.
+* After consulting with the professor last time, I reworked the activity diagrams. I corrected some features that my professor advised me to.
+* I studied the state diagram and sequence diagram and watched tutorials online to start working on them this weekend.  
+* I worked on the certificates with Kleit too.
+
 # **Week 8**
 * I was present at all our meetings.
 * I worked on the documentation of requirements: specifically in the manageability, system interfaces, security, data management, standards compliance, portability with Kleit.
@@ -11,7 +18,7 @@
 * I was present at all our meetings.
 * I worked on the documentation of requirements: specifically in the use scenarios, use cases, assumptions, dependencies, constraints with my other teammates.
 * I wrote the meeting report.
-* I worked with my web group about some sketches and did some thinking of new features we want to add. We created some layout to have a better idea for the implementation of the code.
+* I worked with my web group on some sketches and did some thinking of new features we want to add. We created some layouts to have a better idea for the implementation of the code.
 
 # **Week 6**
 * I was present at our meeting.
@@ -25,14 +32,14 @@
 * We decided which features to include and which not. We decided to include a login/ sign up box, a calendar for the exams and
 pictures of all the certificates that the TestMe offers.
 * We just started implementing some code regarding the web.
-* We decided the logo of the program and webpage.
+* We decided on the logo of the program and webpage.
 
 # **Week 3**
 * Joana suggested we had a live meeting and so we did in Durres.
 * Each of us had prepared a short presentation of the idea of implementation we had.
 * We went to the course center and we discussed and consulted about our project.
 * We decided to do a program for the TestMe part and a webpage presenting the TestMe program. We will use Java for the program and PHP, HTML, CSS, javascript, etc.
-* We did a division of work based on our skills.
+* We divided work based on our skills.
 * We assigned as a task to watch tutorials if needed.
 * I decided to work on the webpage part with two others members of my group.
 * We are working on the sketches of the webpage and how we want it to look.
