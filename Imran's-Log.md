@@ -10,6 +10,8 @@ We finished the Sign In page for both the teacher and the student.
 
 We also created the sign up page for the student but didn't manage to finish its functionality because we encountered a problem with inserting data into the database.
 
+We studied sequence diagrams in order to continue building them. 
+
 
 ***
 
