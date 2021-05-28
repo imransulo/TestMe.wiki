@@ -4,7 +4,7 @@
 -We continued working with the design and the functionality of the program.
 -We finished with creating the Sign In page for the teacher as well as for the student.
 -We almost finished the Sign Up page for the student but we had a problem with data manipulation. 
-
+-We also studied sequence diagrams. 
 
 ***
 
