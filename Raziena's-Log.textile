@@ -1,4 +1,5 @@
 *Week 9*
+-We organized two group meetings. I attended the meetings. 
 -Me and Imran studied more about the windowBuilder functions and usage.
 -We searched and recalled the database statements which we will need to write/read data to/from the database. 
 -We continued working with the design and the functionality of the program.
