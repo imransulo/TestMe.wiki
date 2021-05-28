@@ -27,7 +27,7 @@
 *Week 6*
 -I attended the meeting. 
 -I focused on building use case diagrams.
--I followed and gave my suggestions on the Requirements Specification document.
+-I worked on the Requirements Specification document.
 -Imran shared some javafx tutorials, so I have been practicing, too.
 
 ***
