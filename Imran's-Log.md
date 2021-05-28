@@ -1,3 +1,19 @@
+**Week 8:**
+
+Me and Raziena further studied the usability of WindowBuilder.
+
+We also recalled some database statements.
+
+We continued developing the design of the program as well as its functionality.
+
+We finished the Sign In page for both the teacher and the student.
+
+We also created the sign up page for the student but didn't manage to finish its functionality because we encountered a problem with inserting data into the database.
+
+
+***
+
+
 **Week 7:**
 
 We organized several meetings this week.
@@ -5,7 +21,6 @@ We organized several meetings this week.
 Raziena and I worked on non functional requirements.
 
 We studied some java tutorials, and then installed Java WindowBuilder. 
-
 We also studied how to connect and use my sql with eclipse. 
 
 After connecting them together we started working on the code.
@@ -15,9 +30,9 @@ We designed a decent log in page for the teacher and student using Java Windowsb
 By following professor feedback, I contributed in admin and student use case diagrams. 
 
 
-
-
 ***
+
+
 
 **Week 6:**
 
@@ -27,7 +42,9 @@ I worked on use case diagrams.
 
 During this week I have been practicing on some javafx tutorials.
 
+
 ***
+
 
 **Week 4:**
 
@@ -42,8 +59,9 @@ After discussing the proper requirements, me, Raziena and Kleit presented a UML 
 I carefully followed the work of the students who worked on the web page.
 
 
-
 ***
+
+
 **Week 3:**
 
 We met live for the first time.
@@ -60,9 +78,10 @@ Me and 2 other members are going to work on the java project while the rest will
 
 ***
 
+
 **Week 2**
 
-After talking with the professor, we decided that we should work on the quiz app and called it "TestMe"
+After talking with the professor, we decided that we should work on the quiz app and called it "TestMe".
 
 I created the github account and invited all the other members.
 
@@ -71,8 +90,8 @@ Two of our members visited a course center and talked about the features we are 
 
 ***
 
-**Week 1**
 
+**Week 1**
 
 We discussed about the project idea until we came up with 2 final ideas which were the quiz system and the attendance system.
 
