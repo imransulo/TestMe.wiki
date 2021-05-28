@@ -1,7 +1,7 @@
 *Week 9*
 -We organized two group meetings. I attended the meetings. 
 -Me and Imran studied more about the windowBuilder functions and usage.
--We searched and recalled the database statements which we will need to write/read data to/from the database. 
+-We also searched and recalled the database statements which we will need to write/read data to/from the database. 
 -We continued working with the design and the functionality of the program.
 -We finished with creating the Sign In page for the teacher as well as for the student.
 -We almost finished the Sign Up page for the student but we had a problem with data manipulation. 
