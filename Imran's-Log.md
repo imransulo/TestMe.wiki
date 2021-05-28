@@ -15,6 +15,11 @@ We studied sequence diagrams in order to continue building them.
 
 ***
 
+**Week 8:**
+
+No work to present for this week. 
+
+***
 
 **Week 7:**
 
