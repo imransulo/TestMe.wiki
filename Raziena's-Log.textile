@@ -8,8 +8,9 @@
 -We also studied sequence diagrams.
 
 ***
-
-
+*Week 8*
+-I couldn't work on the project this week. 
+***
 *Week 7*
 -We organized several meetings this week. I attended all the meetings.
 -Imran and I worked on non functional requirements. 
