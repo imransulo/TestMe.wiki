@@ -1,3 +1,10 @@
+# **Week 10**
+* I was present at the meeting organized.
+* I wrote the meeting report for this week.
+* I studied again the sequence diagram and I worked on them as published in Github.
+* I discussed with the web group some tasks they are going to give me next week.
+* I added some diagrams in the requirements specifications and will add other ones after consulting with the professor.
+
 # **Week 9**
 * I was present at all our meetings, at one of them I worked with Kleit live.
 * I worked on the documentation of requirements: I read again the work until the functional requirements, to critically correct or add things needed. I added some functional requirements too.
