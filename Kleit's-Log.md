@@ -1,3 +1,10 @@
+#Week 10
+1.We had a online meeting and as we are approaching the deadline,we gave our thoughts on the final things that need to be done.
+
+2.We divided work and I worked with state diagrams.
+
+3.Me and Martina are working on closing the diagram section.
+
 # Week 9
 1. Martina and I had 1 meeting and we worked together on certificates.
 
