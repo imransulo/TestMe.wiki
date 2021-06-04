@@ -1,3 +1,19 @@
+### Week 10:
+
+We had a online meeting and as we are approaching the deadline, we gave our thoughts on the final things that need to be done.
+
+### Week 9:
+
+I finished the index page of website and started with css files, javascript functions one of them which will be on web is scrolltotop.
+
+### Week 8:
+
+I worked more with the web design and some first pages as index.html homepage and details of the web.
+
+### Week 7:
+
+I attended two of the 3 online meetings this week. We worked on the database of the program, requirements(usability, constraints, assumptions, dependencies, and use/case scenarios). All the group members including me discussed some new ideas about the program and webpage to make it more completed as a project.
+
 ### Week 5:
 I attended all the meeting and discussed about some features to add or remove from basic idea of website.
 During this week I was focused more on the build of website and started with structure, testing some codes and preview of web interface.
