@@ -1,9 +1,10 @@
 *Week 10*
 -Me and Imran finished the sign up page for the student.
 -We continued working with the Teacher section.
+-We created 2 main categories and divided them each into 4 subcategories.
 -We finished the option of listing and adding questions.
--We worked on the option of editing the question but only finished the design.
--We also created 2 main categories and divided them each into 4 subcategories.
+-We also worked on the option of editing the question but only finished the design.
+
 
 ***
 
