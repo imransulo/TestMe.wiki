@@ -1,10 +1,15 @@
 **Week 10:**
 
 Me and Raziena continued working on the code.
+
 We finished the sign up page for the sutudent.
+
 We worked on the Teacher section.
+
 We added 2 main categories in it(Science, Social questions) and each of them has 4 subcategories.
+
 We finished the "list questions", "add question" options.
+
 We also designed the "edit question" option but didnt finish its functionality.
 
 ***
