@@ -1,3 +1,12 @@
+# Week 11
+1.Martina and I had 1 meeting and we worked together.
+
+2.We had one online meeting as a group to discuss the work done,work to be finished and if we needed help on our respective groups. 
+
+3.I worked on DFD Diagrams(Level 0,1,2).
+
+4.I researched all files in github to see if we have anything left to submit or no.
+
 # Week 10
 1.We had a online meeting and as we are approaching the deadline,we gave our thoughts on the final things that need to be done.
 
