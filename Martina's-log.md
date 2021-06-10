@@ -1,3 +1,11 @@
+# **Week 11**
+* I was present at the meeting organized, also I met with Kleit (since we live in the same city) and worked together.
+* I wrote the meeting report for this week.
+* I worked on collaboration diagrams: CD_01_Login, CD_02_StudentTakesExam, CD_03_Student's sign up, CD_04_Teacher, CD_05_Admin.
+* I encountered some difficulty when building the diagram because of the online diagram tools so that took some time but I worked it out.
+* I am studying Swimlane Diagrams to prepare them.
+* Since the end of the project is coming we discussed what is done, what has to be done, and what is left.
+
 # **Week 10**
 * I was present at the meeting organized.
 * I wrote the meeting report for this week.
