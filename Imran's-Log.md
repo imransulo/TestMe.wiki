@@ -1,3 +1,10 @@
+**Week 11:**
+Even for this week, me and Raziena worked on the code.
+We finished the teacher section and all its functionalities except one.
+We also started designing the student section.
+We had an online group meeting where we talked about some last improvements.
+***
+
 **Week 10:**
 
 Me and Raziena continued working on the code.
